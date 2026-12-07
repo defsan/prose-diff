@@ -1,0 +1,25 @@
+{
+  "name": "prose-diff-spike",
+  "displayName": "Prose Diff — Event Spike",
+  "description": "Throwaway logger: records how AI agents and users change text files, to design word-level diff review.",
+  "version": "0.0.1",
+  "publisher": "prose-diff",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/defsan/prose-diff"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": ["onStartupFinished"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      { "command": "proseDiffSpike.mark", "title": "Prose Diff Spike: Add Marker" },
+      { "command": "proseDiffSpike.openLog", "title": "Prose Diff Spike: Open Log File" },
+      { "command": "proseDiffSpike.revealLog", "title": "Prose Diff Spike: Reveal Log File in Finder" }
+    ]
+  }
+}
